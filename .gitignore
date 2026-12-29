@@ -1,5 +1,5 @@
 /.build/
-/dist/
+/dist/*
 __pycache__/
 *.py[cod]
 *.log
@@ -9,6 +9,9 @@ __pycache__/
 *.7z
 *.zip
 *.tar.gz
+!/dist/README.md
+!/dist/c5p-doom-0.2.0.tar.gz
+!/dist/c5p-doom-0.2.0.tar.gz.sha256
 *.wad
 !/happyscreen/freedoom1.wad
 !/happyscreen/freedoom2.wad

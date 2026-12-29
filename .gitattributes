@@ -2,4 +2,6 @@
 vendor/** -text
 *.wad binary
 *.png binary
+*.tar.gz binary
+*.sha256 text eol=lf
 happyscreen/c5p-mips binary
