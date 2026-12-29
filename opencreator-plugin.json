@@ -1,0 +1,15 @@
+{
+  "id": "c5p-doom",
+  "name": "C5P Doom",
+  "version": "0.2.0",
+  "description": "Freedoom Phase 1 and Phase 2 for the Creator 5 Pro touchscreen. Idle only. Silent. No G-code.",
+  "requires": {
+    "models": [
+      "Creator5Pro"
+    ],
+    "modes": [
+      "soc"
+    ]
+  },
+  "happyscreen": "happyscreen"
+}

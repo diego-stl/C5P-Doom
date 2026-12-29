@@ -1,0 +1,5 @@
+* text=auto eol=lf
+vendor/** -text
+*.wad binary
+*.png binary
+happyscreen/c5p-mips binary

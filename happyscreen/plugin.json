@@ -1,0 +1,7 @@
+{
+  "name": "C5P Doom",
+  "version": "0.2.0",
+  "api": 1,
+  "description": "Freedoom Phase 1 and Phase 2 for the Creator 5 Pro touchscreen. Idle only. Silent. No G-code.",
+  "main": "main.lua"
+}
